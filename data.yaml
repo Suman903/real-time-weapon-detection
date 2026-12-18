@@ -1,0 +1,15 @@
+path: ./dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 6
+
+names:
+  0: pistol
+  1: rifle
+  2: knife
+  3: scissors
+  4: axe
+  5: hammer

@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+Weapon-1/
+runs/
+backup/
+*.pt
+*.pth
